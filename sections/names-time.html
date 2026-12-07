@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный справочник по сетевым протоколам на основе Protocol Explorer.">
+  <title>Имена и время · Сеть по шагам</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>Сеть по шагам</a>
+      <nav aria-label="Основная навигация">
+        <a href="../index.html#catalog">Каталог</a>
+        <a href="../sections/web-page.html">Сквозной пример</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell"><nav class="crumbs" aria-label="Путь к странице"><a href="../index.html">Главная</a></nav><h1>Имена и время</h1><p class="intro">DNS помогает найти узел или сведения о домене. NTP помогает синхронизировать часы, от которых в том числе зависит проверка срока действия сертификатов.</p><ul class="topic-grid"><li><h2><a href="../protocols/dns.html">DNS</a></h2><p>Поиск записей по доменному имени</p></li><li><h2><a href="../protocols/dns-over-https.html">DNS over HTTPS</a></h2><p>Защита DNS-обмена клиента с резолвером на участке HTTPS</p></li><li><h2><a href="../protocols/dnssec.html">DNSSEC</a></h2><p>Проверка подлинности и целостности DNS-данных</p></li><li><h2><a href="../protocols/ntp.html">NTP</a></h2><p>Синхронизация времени по сети</p></li></ul><div class="reading"><table>
+<thead>
+<tr class="header">
+<th>Что нужно выяснить</th>
+<th>Где искать</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Какой адрес у имени?</td>
+<td>DNS и записи A или AAAA</td>
+</tr>
+<tr class="even">
+<td>Видит ли наблюдатель содержимое запроса на пути к резолверу?</td>
+<td>HTTPS защищает обмен между клиентом и резолвером</td>
+</tr>
+<tr class="odd">
+<td>Подписаны ли данные зоны и проходит ли подпись проверку?</td>
+<td>DNSSEC</td>
+</tr>
+<tr class="even">
+<td>Куда SMTP-серверу доставить письмо домену?</td>
+<td>DNS и запись MX</td>
+</tr>
+</tbody>
+</table>
+<p>Связанные темы · <a href="web-transport.html">HTTPS и TLS</a> · <a
+href="services.html">SMTP</a> · <a href="../index.html">Каталог</a></p>
+</div></main>
+  <footer class="foot shell"><span>Сеть по шагам</span><a href="https://protocol-explorer-alpha.vercel.app/">Материалы Protocol Explorer</a></footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный справочник по сетевым протоколам на основе Protocol Explorer.">
+  <title>Как работает интернет · Сеть по шагам</title>
+  <link rel="stylesheet" href="assets/styles.css">
+<script defer src="assets/search.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Сеть по шагам</a>
+      <nav aria-label="Основная навигация">
+        <a href="index.html#catalog">Каталог</a>
+        <a href="sections/web-page.html">Сквозной пример</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Справочник по сетевым протоколам</p>
+    <h1>Как работает<br>интернет<span>.</span></h1>
+    <p>39 тем о том, как устройства подключаются к сети, находят друг друга и обмениваются данными.</p>
+    <a class="button" href="#catalog">Открыть каталог</a>
+  </div>
+  <div class="hero-map">
+    <h2>Путь веб-запроса</h2>
+    <ol aria-label="Протоколы веб-запроса">
+      <li><a href="protocols/dns.html"><b>DNS</b><span>Имя → IP-адрес</span></a></li>
+      <li><a href="protocols/tcp.html"><b>TCP</b><span>Соединение</span></a></li>
+      <li><a href="protocols/tls-ssl.html"><b>TLS</b><span>Шифрование</span></a></li>
+      <li><a href="protocols/http.html"><b>HTTP</b><span>Запрос и ответ</span></a></li>
+    </ol>
+    <a class="map-link" href="sections/web-page.html">Разобрать весь сценарий</a>
+  </div>
+</section>
+<section class="catalog" id="catalog">
+  <div class="catalog-heading">
+    <h2>Каталог протоколов</h2>
+    <div class="search" hidden>
+      <label for="filter">Поиск по каталогу</label>
+      <input id="filter" type="search" placeholder="Например, DNS или QUIC">
+    </div>
+  </div>
+  <p id="status" role="status" hidden></p>
+  <div class="cards"><article class="card" data-section><h3><a href="sections/access.html">Подключение к сети</a></h3><p>Ethernet, Wi-Fi и получение сетевых настроек.</p><ul class="chips"><li><a href="protocols/ethernet.html">Ethernet</a></li><li><a href="protocols/pppoe.html">PPPoE</a></li><li><a href="protocols/wi-fi.html">Wi-Fi</a></li><li><a href="protocols/wpa3.html">WPA3</a></li><li><a href="protocols/radius.html">RADIUS</a></li><li><a href="protocols/captive-portal.html">Captive Portal</a></li><li><a href="protocols/dhcp.html">DHCP</a></li></ul></article><article class="card" data-section><h3><a href="sections/network.html">Адресация и маршрутизация</a></h3><p>IP-адреса, выбор маршрута и диагностика.</p><ul class="chips"><li><a href="protocols/ip.html">IP</a></li><li><a href="protocols/ipv6.html">IPv6</a></li><li><a href="protocols/bgp.html">BGP</a></li><li><a href="protocols/icmp.html">ICMP</a></li><li><a href="protocols/igmp.html">IGMP</a></li></ul></article><article class="card" data-section><h3><a href="sections/names-time.html">Имена и время</a></h3><p>Поиск адресов по имени, проверка DNS и точное время.</p><ul class="chips"><li><a href="protocols/dns.html">DNS</a></li><li><a href="protocols/dns-over-https.html">DNS over HTTPS</a></li><li><a href="protocols/dnssec.html">DNSSEC</a></li><li><a href="protocols/ntp.html">NTP</a></li></ul></article><article class="card" data-section><h3><a href="sections/web-transport.html">Транспорт и веб</a></h3><p>Доставка данных, веб-запросы и шифрование.</p><ul class="chips"><li><a href="protocols/tcp.html">TCP</a></li><li><a href="protocols/udp.html">UDP</a></li><li><a href="protocols/quic.html">QUIC</a></li><li><a href="protocols/tls-ssl.html">TLS/SSL</a></li><li><a href="protocols/http.html">HTTP</a></li><li><a href="protocols/https.html">HTTPS</a></li><li><a href="protocols/websocket.html">WebSocket</a></li></ul></article><article class="card" data-section><h3><a href="sections/media.html">Звонки и трансляции</a></h3><p>Сигнализация, видеозвонки и публикация потоков.</p><ul class="chips"><li><a href="protocols/webrtc.html">WebRTC</a></li><li><a href="protocols/sip.html">SIP</a></li><li><a href="protocols/rtsp.html">RTSP</a></li><li><a href="protocols/rtmp.html">RTMP</a></li></ul></article><article class="card" data-section><h3><a href="sections/services.html">Почта, файлы и команды</a></h3><p>Обмен письмами, работа с файлами и удалённый доступ.</p><ul class="chips"><li><a href="protocols/smtp.html">SMTP</a></li><li><a href="protocols/pop3.html">POP3</a></li><li><a href="protocols/imap.html">IMAP</a></li><li><a href="protocols/ftp.html">FTP</a></li><li><a href="protocols/smb.html">SMB</a></li><li><a href="protocols/ssh.html">SSH</a></li><li><a href="protocols/modbus.html">Modbus</a></li></ul></article><article class="card" data-section><h3><a href="sections/intermediaries.html">Прокси и VPN</a></h3><p>Сетевые посредники и защищённые туннели.</p><ul class="chips"><li><a href="protocols/http-proxy.html">HTTP Proxy</a></li><li><a href="protocols/socks5.html">SOCKS5</a></li><li><a href="protocols/reverse-proxy.html">Reverse Proxy</a></li><li><a href="protocols/wireguard.html">WireGuard</a></li><li><a href="protocols/ipsec.html">IPsec</a></li></ul></article></div>
+</section>
+</main>
+  <footer class="foot shell"><span>Сеть по шагам</span><a href="https://protocol-explorer-alpha.vercel.app/">Материалы Protocol Explorer</a></footer>
+</body>
+</html>

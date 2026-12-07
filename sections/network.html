@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный справочник по сетевым протоколам на основе Protocol Explorer.">
+  <title>Адресация, маршрутизация и диагностика · Сеть по шагам</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>Сеть по шагам</a>
+      <nav aria-label="Основная навигация">
+        <a href="../index.html#catalog">Каталог</a>
+        <a href="../sections/web-page.html">Сквозной пример</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell"><nav class="crumbs" aria-label="Путь к странице"><a href="../index.html">Главная</a></nav><h1>Адресация, маршрутизация и диагностика</h1><p class="intro">Маршрутизатор выбирает следующий узел по IP-адресу назначения и таблице маршрутизации. Канальный заголовок формируется заново для следующего участка. По пути TTL в IPv4 или Hop Limit в IPv6 уменьшается.</p><ul class="topic-grid"><li><h2><a href="../protocols/ip.html">IP</a></h2><p>Доставка пакетов между сетями</p></li><li><h2><a href="../protocols/ipv6.html">IPv6</a></h2><p>Адресация и доставка пакетов с 128-битными адресами</p></li><li><h2><a href="../protocols/bgp.html">BGP</a></h2><p>Обмен маршрутами между автономными системами</p></li><li><h2><a href="../protocols/icmp.html">ICMP</a></h2><p>Служебные сообщения и диагностика в IP-сети</p></li><li><h2><a href="../protocols/igmp.html">IGMP</a></h2><p>Управление членством в группах IPv4 multicast</p></li></ul><div class="reading"><p>В домашнем сценарии NAT меняет адрес и, при трансляции портов, порт.
+Маршрутизация определяет направление доставки. BGP сообщает достижимые
+префиксы, после чего обычные IP-пакеты пересылаются согласно выбранным
+маршрутам. Взаимодействие видно в <a href="web-page.html">сквозном
+примере</a>.</p>
+<p>Связанные темы · <a href="access.html">Подключение к сети</a> · <a
+href="web-transport.html">TCP</a> · <a
+href="../index.html">Каталог</a></p>
+</div></main>
+  <footer class="foot shell"><span>Сеть по шагам</span><a href="https://protocol-explorer-alpha.vercel.app/">Материалы Protocol Explorer</a></footer>
+</body>
+</html>
